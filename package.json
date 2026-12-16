@@ -1,9 +1,10 @@
 {
   "dependencies": {
-    "cross-spawn": "^7.0.5",
+    "cross-spawn": "^8.0.0",
     "exif-be-gone": "^1.5.1",
-    "hugo-extended": "^0.164.0",
-    "prettier": "^3.3.3"
+    "hugo-extended": "^0.172.2",
+    "prettier": "^3.10.3",
+    "sass-embedded": "^1.109.0"
   },
   "scripts": {
     "format": "prettier --write content/",
@@ -16,8 +17,8 @@
     "remove-exif": "node exif.js"
   },
   "devDependencies": {
-    "husky": "^9.1.6",
-    "w3c-html-validator": "^2.0.2"
+    "husky": "^9.1.7",
+    "w3c-html-validator": "^2.2.4"
   },
   "allowScripts": {
     "hugo-extended": true
