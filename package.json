@@ -4,7 +4,7 @@
     "exif-be-gone": "^1.5.1",
     "hugo-extended": "^0.172.2",
     "prettier": "^3.10.3",
-    "sass-embedded": "^1.109.0"
+    "sass-embedded": "^2.3.0"
   },
   "scripts": {
     "format": "prettier --write content/",
