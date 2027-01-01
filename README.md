@@ -2,6 +2,12 @@
 
 My blog.
 
+## Setup
+
+```bash
+git config push.recurseSubmodules on-demand
+```
+
 ## Installation
 
 ```bash
